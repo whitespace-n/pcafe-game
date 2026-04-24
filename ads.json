@@ -1,0 +1,18 @@
+{
+  "home": [
+    {
+      "id": "h1",
+      "imageUrl": "/ads/banner_home.jpg",
+      "alt": "カフェからのお知らせ",
+      "link": null
+    }
+  ],
+  "result": [
+    {
+      "id": "r1",
+      "imageUrl": "/ads/banner_result.jpg",
+      "alt": "カフェのイベント情報",
+      "link": null
+    }
+  ]
+}
